@@ -1,0 +1,46 @@
+{
+  "config": {
+    "flow_title": "{name}",
+    "step": {
+      "user": {
+        "description": "Choose the Hive lamp. Close the Phoscon app first, the lamp accepts only one Bluetooth client.",
+        "data": {
+          "address": "Lamp"
+        }
+      },
+      "confirm": {
+        "description": "Set up {name}?"
+      }
+    },
+    "abort": {
+      "no_devices_found": "No Hive lamp found in Bluetooth range.",
+      "already_configured": "This lamp is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "description": "Keeping the connection open delivers knob events and state changes instantly, but the Phoscon phone app cannot connect to the lamp while Home Assistant holds the connection.",
+        "data": {
+          "keep_connected": "Keep connected"
+        }
+      }
+    }
+  },
+  "entity": {
+    "event": {
+      "knob": {
+        "name": "Knob",
+        "state_attributes": {
+          "event_type": {
+            "state": {
+              "rotate_right": "Rotate right",
+              "rotate_left": "Rotate left",
+              "press": "Press"
+            }
+          }
+        }
+      }
+    }
+  }
+}
