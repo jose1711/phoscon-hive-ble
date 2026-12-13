@@ -102,4 +102,4 @@ connection handling is not covered by automated tests.
 
 ## License
 
-CC0 1.0 Universal, see [LICENSE](LICENSE).
+BSD Zero Clause License (0BSD), see [LICENSE](LICENSE).
